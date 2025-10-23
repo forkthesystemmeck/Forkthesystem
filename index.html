@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fork the System — Community Food Drive</title>
+  <meta name="description" content="Fork the System — community-driven food relief in Mecklenburg County. Volunteer, donate, join us."/>
+  <style>
+    :root{
+      --bg:#f7f3e6; /* soft cream */
+      --panel:#8a8431; /* olive-ish (matches flyer) */
+      --accent:#dca67e; /* peach */
+      --brand:#163ab6; /* deep blue for headline */
+      --muted:#222;
+      --white:#ffffff;
+    }
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, "Helvetica Neue", Arial, sans-serif;
+      background:var(--bg);
+      color:var(--muted);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .wrap{
+      max-width:900px;
+      margin:28px auto;
+      padding:28px;
+    }
+
+    /* Header */
+    .hero{
+      display:flex;
+      gap:22px;
+      align-items:flex-start;
+      background:linear-gradient(180deg,var(--panel), #7f7a2b);
+      padding:28px;
+      border-radius:12px;
+      color:var(--white);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    }
+    .brand{
+      flex:1 1 320px;
+    }
+    .brand h1{
+      margin:0;
+      font-size:64px;
+      letter-spacing:2px;
+      color:var(--bg);
+      line-height:0.88;
+      font-weight:800;
+      -webkit-text-stroke:2px var(--brand);
+      text-transform:uppercase;
+    }
+    .brand .subtitle{
+      display:block;
+      margin-top:8px;
+      font-style:italic;
+      font-weight:600;
+      color:var(--accent);
+      font-size:18px;
+    }
+    .bolt{
+      width:220px;
+      height:220px;
+      background:transparent;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .bolt svg{width:100%; height:100%; filter:drop-shadow(0 8px 18px rgba(0,0,0,0.15));}
+
+    /* Content area */
+    .content{
+      margin-top:20px;
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:20px;
+      align-items:start;
+    }
+    @media (max-width:880px){
+      .hero{flex-direction:column; align-items:stretch}
+      .brand h1{font-size:48px}
+      .content{grid-template-columns:1fr; padding-bottom:12px}
+    }
+
+    .panel{
+      background:var(--white);
+      border-radius:10px;
+      padding:18px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.06);
+    }
+
+    h2{
+      margin:6px 0 12px;
+      font-size:20px;
+      color:var(--brand);
+    }
+
+    .mission{
+      font-size:15px;
+      color:#1f1f1f;
+    }
+
+    .donate-buttons{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      margin-top:8px;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:12px;
+      padding:12px 14px;
+      border-radius:8px;
+      border:0;
+      cursor:pointer;
+      font-weight:700;
+      text-decoration:none;
+      color:var(--white);
+      font-size:16px;
+    }
+    .btn-paypal{ background:#005ea6; }
+    .btn-venmo{ background:#3d95ff; }
+    .btn-cashapp{ background:#00c805; color:#062b00;}
+    .btn-manual{ background:#f2a33a; color:#231f10; font-weight:800; }
+
+    .small{
+      font-size:13px; color:#666; margin-top:8px;
+    }
+
+    .faq{
+      margin-top:12px;
+      background:#fafafa;
+      padding:10px;
+      border-radius:8px;
+      border:1px solid #eee;
+      font-size:14px;
+    }
+
+    .volunteer{
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+    }
+
+    footer{
+      margin-top:22px;
+      text-align:center;
+      color:#444;
+      font-size:13px;
+    }
+
+    .qr-row{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+    .qr{
+      background:var(--panel);
+      padding:12px;
+      border-radius:8px;
+      color:var(--white);
+      text-align:center;
+    }
+    .muted{color:#666; font-size:13px;}
+    .sponsors{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px}
+    .sponsor-chip{background:#f3f3f3; padding:6px 10px; border-radius:999px; font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero" role="banner" aria-label="Fork the System header">
+      <div class="brand">
+        <h1>FORK</h1>
+        <div class="subtitle">the system</div>
+        <div class="subtitle" style="margin-top:14px; font-style:normal; color:var(--accent); font-weight:800; font-size:16px;">
+          <span style="display:block">We’ll fix it ourselves</span>
+        </div>
+      </div>
+
+      <div class="bolt" aria-hidden="true">
+        <!-- fork + lightning SVG -->
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="bolt fork">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#f0c5a8"/>
+              <stop offset="1" stop-color="#d6a77a"/>
+            </linearGradient>
+          </defs>
+          <rect width="200" height="200" fill="transparent"/>
+          <polygon points="70,12 130,12 80,120 140,120 40,188 84,80 30,80" fill="url(#g)" opacity="0.98"/>
+          <path d="M108 24c2 5 6 12 8 18 3 7 8 18 10 28" stroke="#0e0e0e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M82 34c-3 6-6 14-7 21-2 10 0 26 2 38" stroke="#0e0e0e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- drawn fork -->
+          <path d="M96 44 L110 34 L126 46 L118 62 L106 78 L94 62 Z" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(-6,8) rotate(-12 110 60)"/>
+        </svg>
+      </div>
+    </header>
+
+    <main class="content" role="main">
+      <!-- left column -->
+      <section class="panel" aria-labelledby="about">
+        <h2 id="about">Our Mission</h2>
+        <p class="mission">
+          Some might say <strong>Fork the System</strong> sounds too loud. We agree — and that’s the point.
+          Even with SNAP and assistance programs, our community still relies on <strong>20+ food banks</strong> to keep bellies full. Rather than wait for policy to catch up, we collect food, share hot meals, and connect families with resources — neighbor to neighbor.
+        </p>
+
+        <h2 style="margin-top:18px">Why we exist</h2>
+        <p class="mission">
+          We are a grassroots outreach project in Mecklenburg County mobilizing volunteers, businesses, and neighbors to make sure no family goes hungry while systems fail to meet immediate needs.
+        </p>
+
+        <h2 style="margin-top:18px">Donate</h2>
+        <p class="small">Your gift helps cover supplemental groceries, packaging, and hot meals for families. Replace the placeholder links below with your actual payment handles before publishing.</p>
+
+        <div class="donate-buttons" aria-label="donation options">
+          <!-- Replace the hrefs below with your real links -->
+          <a class="btn btn-paypal" href="https://www.paypal.com/paypalme/YOUR_HANDLE" target="_blank" rel="noopener noreferrer" aria-label="Donate via PayPal">
+            Donate via PayPal
+          </a>
+          <a class="btn btn-venmo" href="https://venmo.com/YOUR_HANDLE" target="_blank" rel="noopener noreferrer" aria-label="Donate via Venmo">
+            Donate via Venmo
+          </a>
+          <a class="btn btn-cashapp" href="https://cash.app/$YOUR_HANDLE" target="_blank" rel="noopener noreferrer" aria-label="Donate via Cash App">
+            Donate via Cash App
+          </a>
+          <a class="btn btn-manual" href="mailto:forkthesystemmeck@gmail.com?subject=Donation%20Inquiry" aria-label="Email for donation assistance">
+            Need help donating? Email us
+          </a>
+        </div>
+
+        <div class="small" style="margin-top:10px;">
+          <strong>Important:</strong> If you need tax-deductible receipts, please contact us about our fiscal sponsor options. We can accept donations directly (see above), but tax receipts require either our future nonprofit status or a fiscal sponsor.
+        </div>
+
+        <div class="faq">
+          <strong>FAQ — Is it legal to accept donations?</strong>
+          <p style="margin:8px 0 0;">
+            Yes — you may accept monetary donations as an informal community project. That said, if you want donors to receive <em>tax-deductible</em> receipts, or if you plan to hold larger sums and issue receipts, we strongly recommend working with a fiscal sponsor (a local 501(c)(3)) or forming a nonprofit. Keep accurate records of donations and how funds are spent; transparency builds trust with supporters.
+          </p>
+        </div>
+
+        <h2 style="margin-top:18px">Volunteer</h2>
+        <div class="volunteer">
+          <p class="small">We rely on neighbors. To volunteer: email us at</p>
+          <a href="mailto:forkthesystemmeck@gmail.com" class="btn btn-manual" style="width:100%; text-align:center;">forkthesystemmeck@gmail.com</a>
+          <p class="muted" style="margin-top:6px;">Include: name, availability, role preference (sorting, pickup, distribution, outreach).</p>
+        </div>
+
+      </section>
+
+      <!-- right column -->
+      <aside class="panel" aria-labelledby="event">
+        <h2 id="event">Pilot Event</h2>
+        <p class="small"><strong>Plan:</strong> donation collection for 1–2 weeks, then a 1-day distribution event at a local school (date TBD).</p>
+
+        <h2 style="margin-top:14px">How you can help</h2>
+        <ul style="padding-left:18px; margin-top:6px;">
+          <li>Drop off canned and boxed foods at local collection bins</li>
+          <li>Volunteer for sorting & distribution</li>
+          <li>Restaurants: donate prepared hot meals or help with catering</li>
+          <li>Sponsors: provide in-kind or monetary support</li>
+        </ul>
+
+        <h2 style="margin-top:14px">Scan & Share</h2>
+        <div class="qr-row" style="margin-top:8px;">
+          <!-- Small mock QR area — generate a QR that points to the hosted page and replace the image below -->
+          <div class="qr">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=REPLACE_WITH_YOUR_URL" alt="QR code - replace with generated QR" style="display:block; margin:0 auto 8px; background:white; padding:6px; border-radius:6px;">
+            <div style="font-size:13px; font-weight:700;">Scan to donate & volunteer</div>
+          </div>
+        </div>
+
+        <h2 style="margin-top:14px">Partners & Thanks</h2>
+        <div class="sponsors">
+          <div class="sponsor-chip">School Partner</div>
+          <div class="sponsor-chip">Local Pantry</div>
+          <div class="sponsor-chip">Restaurants</div>
+        </div>
+
+        <div style="margin-top:12px;" class="small">
+          Want your logo here? Email <a href="mailto:forkthesystemmeck@gmail.com">forkthesystemmeck@gmail.com</a>.
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="muted">Fork the System — a community outreach project in Mecklenburg County</div>
+      <div style="margin-top:6px;" class="muted">Contact: <a href="mailto:forkthesystemmeck@gmail.com">forkthesystemmeck@gmail.com</a></div>
+    </footer>
+  </div>
+
+  <!-- Helpful developer notes (do not delete in production): 
+       * Replace PayPal/Venmo/CashApp hrefs with actual handles.
+       * Generate a real QR code that points to the hosted page and update the image src.
+       * If you need a hosted donation form (Stripe, PayPal Donate buttons, etc.), a simple integration guide can be added.
+       * Consider showing a small "Fiscal Sponsor" section if/when you secure one.
+  -->
+</body>
+</html>
